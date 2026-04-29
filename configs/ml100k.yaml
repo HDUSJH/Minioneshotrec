@@ -1,0 +1,32 @@
+# MinioneRec on MovieLens-100K
+experiment_name: "ml100k_minionerec"
+
+model:
+  type: "minionerec"
+  d_model: 64
+  d_hidden: 128
+  dropout: 0.1
+  temperature: 0.07
+  num_prototypes: 32
+  use_protonet: true
+
+data:
+  path: "data/processed/ml100k.pkl"
+  max_seq_len: 20
+
+training:
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.00001
+  max_epochs: 30
+  patience: 5
+  grad_clip: 1.0
+  device: "cpu"
+  log_every: 50
+
+eval:
+  k_list: [5, 10, 20]
+
+serving:
+  index_type: "Flat"
+  top_k: 50

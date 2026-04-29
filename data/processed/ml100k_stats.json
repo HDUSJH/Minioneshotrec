@@ -1,0 +1,9 @@
+{
+  "dataset": "MovieLens-100K",
+  "num_interactions": 54413,
+  "num_users": 938,
+  "num_items": 1008,
+  "num_train": 51599,
+  "num_val": 938,
+  "num_test": 938
+}

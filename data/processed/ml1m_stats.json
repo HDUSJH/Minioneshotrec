@@ -1,0 +1,9 @@
+{
+  "dataset": "MovieLens-1M",
+  "num_interactions": 574376,
+  "num_users": 6034,
+  "num_items": 3125,
+  "num_train": 556274,
+  "num_val": 6034,
+  "num_test": 6034
+}
